@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="JobHub - Find your dream job or hire top talent. Thousands of job listings from leading companies.">
+    <title>JobHub - Find Your Dream Job</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <input type="checkbox" id="nav-toggle">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="images/logo.svg" alt="JobHub Logo">
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="jobs.html">Jobs</a>
+                <a href="companies.html">Companies</a>
+                <a href="post-job.html">Post a Job</a>
+                <a href="dashboard.html">Dashboard</a>
+            </div>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-outline btn-sm">Log In</a>
+                <a href="register.html" class="btn btn-primary btn-sm">Sign Up</a>
+                <label for="nav-toggle" class="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </label>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <!-- Gradient-only background since images couldn't be generated -->
+        </div>
+        <div class="hero-content animate-in">
+            <h1>Find Your Dream Job Today</h1>
+            <p>Connecting talented professionals with the world's leading companies. Browse thousands of job listings
+                tailored to your skills.</p>
+            <div class="hero-search">
+                <input type="text" placeholder="Job title, keyword, or company..." id="heroSearch">
+                <a href="jobs.html" class="btn btn-primary">Search Jobs</a>
+            </div>
+            <div class="tags mt-3" style="justify-content:center">
+                <span class="tag" style="background:rgba(255,255,255,.15);color:#fff">Remote</span>
+                <span class="tag" style="background:rgba(255,255,255,.15);color:#fff">Full-Time</span>
+                <span class="tag" style="background:rgba(255,255,255,.15);color:#fff">Engineering</span>
+                <span class="tag" style="background:rgba(255,255,255,.15);color:#fff">Design</span>
+                <span class="tag" style="background:rgba(255,255,255,.15);color:#fff">Marketing</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-4">
+                <div class="stat-card animate-in">
+                    <div class="stat-number">12,500+</div>
+                    <div class="stat-label">Active Jobs</div>
+                </div>
+                <div class="stat-card animate-in">
+                    <div class="stat-number">8,200+</div>
+                    <div class="stat-label">Companies</div>
+                </div>
+                <div class="stat-card animate-in">
+                    <div class="stat-number">45,000+</div>
+                    <div class="stat-label">Job Seekers</div>
+                </div>
+                <div class="stat-card animate-in">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Satisfaction Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Jobs -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Job Openings</h2>
+                <p>Handpicked opportunities from top companies hiring right now</p>
+            </div>
+            <div class="grid grid-3">
+
+                <!-- Job Card 1 -->
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-logo" style="background:linear-gradient(135deg,#4285F4,#34A853)">G</div>
+                        <div>
+                            <div class="card-title">Senior Frontend Developer</div>
+                            <div class="card-subtitle">Google &bull; Mountain View, CA</div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p>Build innovative user interfaces for Google's core products using modern web technologies.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">React</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Full-Time</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="badge badge-accent">$150k - $220k</span>
+                        <a href="job-details.html" class="btn btn-outline btn-sm">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Job Card 2 -->
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-logo" style="background:linear-gradient(135deg,#0077B5,#00A0DC)">in</div>
+                        <div>
+                            <div class="card-title">Product Designer</div>
+                            <div class="card-subtitle">LinkedIn &bull; San Francisco, CA</div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p>Shape the future of professional networking with user-centered design solutions.</p>
+                        <div class="tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">UX Research</span>
+                            <span class="tag">Full-Time</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="badge badge-accent">$130k - $185k</span>
+                        <a href="job-details.html" class="btn btn-outline btn-sm">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Job Card 3 -->
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-logo" style="background:linear-gradient(135deg,#FF6F00,#FF8F00)">A</div>
+                        <div>
+                            <div class="card-title">Data Scientist</div>
+                            <div class="card-subtitle">Amazon &bull; Seattle, WA</div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p>Leverage big data and machine learning to drive business decisions at scale.</p>
+                        <div class="tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">ML</span>
+                            <span class="tag">Remote</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="badge badge-accent">$140k - $200k</span>
+                        <a href="job-details.html" class="btn btn-outline btn-sm">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Job Card 4 -->
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-logo" style="background:linear-gradient(135deg,#1DB954,#1ed760)">S</div>
+                        <div>
+                            <div class="card-title">Backend Engineer</div>
+                            <div class="card-subtitle">Spotify &bull; Stockholm, Sweden</div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p>Build scalable microservices powering music streaming for millions of users worldwide.</p>
+                        <div class="tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">Microservices</span>
+                            <span class="tag">Full-Time</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="badge badge-accent">$120k - $175k</span>
+                        <a href="job-details.html" class="btn btn-outline btn-sm">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Job Card 5 -->
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-logo" style="background:linear-gradient(135deg,#E1306C,#F56040)">I</div>
+                        <div>
+                            <div class="card-title">Marketing Manager</div>
+                            <div class="card-subtitle">Instagram &bull; New York, NY</div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p>Lead global marketing campaigns and brand strategies for one of the world's top platforms.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">Marketing</span>
+                            <span class="tag">Strategy</span>
+                            <span class="tag">Hybrid</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="badge badge-accent">$110k - $160k</span>
+                        <a href="job-details.html" class="btn btn-outline btn-sm">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Job Card 6 -->
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-logo" style="background:linear-gradient(135deg,#5B2C6F,#8E44AD)">T</div>
+                        <div>
+                            <div class="card-title">DevOps Engineer</div>
+                            <div class="card-subtitle">Twitch &bull; Remote</div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p>Manage cloud infrastructure and CI/CD pipelines for a live-streaming platform at scale.</p>
+                        <div class="tags">
+                            <span class="tag">AWS</span>
+                            <span class="tag">Kubernetes</span>
+                            <span class="tag">Remote</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="badge badge-accent">$125k - $180k</span>
+                        <a href="job-details.html" class="btn btn-outline btn-sm">View Details</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-3">
+                <a href="jobs.html" class="btn btn-primary btn-lg">Browse All Jobs &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Companies -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Trusted By Leading Companies</h2>
+                <p>Join thousands of companies that trust JobHub to find their next great hire</p>
+            </div>
+            <div class="grid grid-4" style="text-align:center">
+                <div class="card" style="padding:30px">
+                    <div class="card-logo"
+                        style="background:linear-gradient(135deg,#4285F4,#34A853);margin:0 auto 12px;width:60px;height:60px;font-size:1.5rem">
+                        G</div>
+                    <h4>Google</h4>
+                    <p style="color:var(--gray);font-size:.85rem;margin:0">125 open positions</p>
+                </div>
+                <div class="card" style="padding:30px">
+                    <div class="card-logo"
+                        style="background:linear-gradient(135deg,#000,#333);margin:0 auto 12px;width:60px;height:60px;font-size:1.5rem">
+                        A</div>
+                    <h4>Apple</h4>
+                    <p style="color:var(--gray);font-size:.85rem;margin:0">98 open positions</p>
+                </div>
+                <div class="card" style="padding:30px">
+                    <div class="card-logo"
+                        style="background:linear-gradient(135deg,#0078D4,#00BCF2);margin:0 auto 12px;width:60px;height:60px;font-size:1.5rem">
+                        M</div>
+                    <h4>Microsoft</h4>
+                    <p style="color:var(--gray);font-size:.85rem;margin:0">210 open positions</p>
+                </div>
+                <div class="card" style="padding:30px">
+                    <div class="card-logo"
+                        style="background:linear-gradient(135deg,#FF6F00,#FF8F00);margin:0 auto 12px;width:60px;height:60px;font-size:1.5rem">
+                        A</div>
+                    <h4>Amazon</h4>
+                    <p style="color:var(--gray);font-size:.85rem;margin:0">175 open positions</p>
+                </div>
+            </div>
+            <div class="text-center mt-3">
+                <a href="companies.html" class="btn btn-outline btn-lg">View All Companies &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>How It Works</h2>
+                <p>Get started in three simple steps</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="card text-center" style="padding:40px 24px">
+                    <div
+                        style="width:70px;height:70px;border-radius:50%;background:var(--accent-light);display:flex;align-items:center;justify-content:center;margin:0 auto 20px">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0f9b8e" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                            <circle cx="12" cy="7" r="4" />
+                        </svg>
+                    </div>
+                    <h3 style="font-size:1.15rem;margin-bottom:.5rem">Create Account</h3>
+                    <p style="color:var(--gray);font-size:.9rem;margin:0">Sign up for free and set up your professional
+                        profile in minutes.</p>
+                </div>
+                <div class="card text-center" style="padding:40px 24px">
+                    <div
+                        style="width:70px;height:70px;border-radius:50%;background:var(--accent-light);display:flex;align-items:center;justify-content:center;margin:0 auto 20px">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0f9b8e" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8" />
+                            <path d="m21 21-4.3-4.3" />
+                        </svg>
+                    </div>
+                    <h3 style="font-size:1.15rem;margin-bottom:.5rem">Search & Apply</h3>
+                    <p style="color:var(--gray);font-size:.9rem;margin:0">Browse thousands of job listings and apply
+                        with a single click.</p>
+                </div>
+                <div class="card text-center" style="padding:40px 24px">
+                    <div
+                        style="width:70px;height:70px;border-radius:50%;background:var(--accent-light);display:flex;align-items:center;justify-content:center;margin:0 auto 20px">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0f9b8e" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                            <polyline points="22 4 12 14.01 9 11.01" />
+                        </svg>
+                    </div>
+                    <h3 style="font-size:1.15rem;margin-bottom:.5rem">Get Hired</h3>
+                    <p style="color:var(--gray);font-size:.9rem;margin:0">Land your dream job and start the next chapter
+                        of your career.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section"
+        style="background:linear-gradient(135deg,var(--primary) 0%,var(--primary-light) 100%);text-align:center;color:#fff">
+        <div class="container">
+            <h2 style="color:#fff;margin-bottom:1rem">Ready to Take the Next Step?</h2>
+            <p style="color:rgba(255,255,255,.7);font-size:1.1rem;max-width:550px;margin:0 auto 2rem">Join thousands of
+                professionals who found their perfect career match through JobHub.</p>
+            <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+                <a href="register.html" class="btn btn-primary btn-lg">Create Free Account</a>
+                <a href="jobs.html" class="btn btn-white btn-lg">Browse Jobs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="nav-logo" style="margin-bottom:16px">
+                        <img src="images/logo.svg" alt="JobHub" style="filter:brightness(10)">
+                    </a>
+                    <p>JobHub connects talented professionals with innovative companies worldwide. Your next career
+                        opportunity is just a click away.</p>
+                </div>
+                <div>
+                    <h4>For Job Seekers</h4>
+                    <ul>
+                        <li><a href="jobs.html">Browse Jobs</a></li>
+                        <li><a href="companies.html">Companies</a></li>
+                        <li><a href="register.html">Create Account</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>For Employers</h4>
+                    <ul>
+                        <li><a href="post-job.html">Post a Job</a></li>
+                        <li><a href="register.html">Register</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Resources</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 JobHub. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

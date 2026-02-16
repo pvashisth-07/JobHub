@@ -1,0 +1,200 @@
+/* ===== Responsive Styles ===== */
+
+/* Tablet & smaller desktops */
+@media (max-width: 1024px) {
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .layout-sidebar {
+        grid-template-columns: 240px 1fr;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 260px 1fr;
+    }
+}
+
+/* Tablets */
+@media (max-width: 868px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    .hero h1 {
+        font-size: 2.25rem;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 65px;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        flex-direction: column;
+        padding: 20px;
+        gap: 0;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow);
+        transform: translateY(-120%);
+        transition: transform var(--transition);
+        z-index: 999;
+    }
+
+    #nav-toggle:checked~.nav-container .nav-links {
+        transform: translateY(0);
+    }
+
+    .nav-links a {
+        padding: 12px 0;
+        width: 100%;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links a:last-child {
+        border-bottom: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-actions .btn {
+        padding: 8px 16px;
+        font-size: .8rem;
+    }
+
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .layout-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 576px) {
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    h2 {
+        font-size: 1.35rem;
+    }
+
+    h3 {
+        font-size: 1.2rem;
+    }
+
+    .hero h1 {
+        font-size: 1.75rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero-search {
+        flex-direction: column;
+    }
+
+    .hero-search .btn {
+        border-radius: 0;
+    }
+
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 40px 0;
+    }
+
+    .page-header {
+        padding: 40px 0;
+    }
+
+    .page-header h1 {
+        font-size: 1.6rem;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .auth-card {
+        padding: 24px;
+    }
+
+    .nav-actions .btn-outline {
+        display: none;
+    }
+
+    .job-detail-header {
+        flex-direction: column;
+    }
+
+    .job-meta {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .profile-stats {
+        gap: 16px;
+    }
+
+    .card-footer {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .btn-lg {
+        padding: 14px 28px;
+        font-size: .95rem;
+    }
+
+    table {
+        font-size: .8rem;
+    }
+
+    th,
+    td {
+        padding: 10px 12px;
+    }
+}

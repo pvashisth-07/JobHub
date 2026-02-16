@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore top companies hiring on JobHub. Find your ideal workplace and see open positions.">
+    <title>Companies Directory - JobHub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <input type="checkbox" id="nav-toggle">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="images/logo.svg" alt="JobHub Logo">
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="jobs.html">Jobs</a>
+                <a href="companies.html" class="active">Companies</a>
+                <a href="post-job.html">Post a Job</a>
+                <a href="dashboard.html">Dashboard</a>
+            </div>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-outline btn-sm">Log In</a>
+                <a href="register.html" class="btn btn-primary btn-sm">Sign Up</a>
+                <label for="nav-toggle" class="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </label>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> &rarr; <span>Companies</span>
+            </div>
+            <h1>Companies Directory</h1>
+            <p>Explore 8,200+ companies hiring on JobHub</p>
+        </div>
+    </div>
+
+    <!-- Search & Filter -->
+    <section style="padding:30px 0;background:var(--light)">
+        <div class="container">
+            <div style="display:flex;gap:12px;flex-wrap:wrap;max-width:700px;margin:0 auto">
+                <input type="text" class="form-control" placeholder="Search companies..."
+                    style="flex:1;min-width:200px">
+                <select class="form-control" style="width:auto;min-width:180px">
+                    <option>All Industries</option>
+                    <option>Technology</option>
+                    <option>Finance</option>
+                    <option>Healthcare</option>
+                    <option>E-Commerce</option>
+                    <option>Entertainment</option>
+                </select>
+                <button class="btn btn-primary">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Companies Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-3">
+
+                <!-- Company 1 -->
+                <div class="card text-center" style="padding:30px">
+                    <div class="card-logo"
+                        style="background:linear-gradient(135deg,#4285F4,#34A853);margin:0 auto 16px;width:70px;height:70px;font-size:1.7rem">
+                        G</div>
+                    <h3 style="font-size:1.15rem;margin-bottom:4px">Google</h3>
+                    <p style="color:var(--gray);font-size:.85rem;margin-bottom:12px">Technology &bull; Mountain View, CA
+                    </p>
+                    <p style="font-size:.88rem;color:var(--dark-gray);margin-bottom:16px">Organizing the world's
+                        information and making it universally accessible and useful.</p>
+                    <div class="flex-between" style="gap:8px">
+                        <span class="badge badge-accent">125 Jobs</span>
+                        <a href="jobs.html" class="btn btn-outline btn-sm">View Jobs</a>
+                    </div>
+                </div>
+
+                <!-- Company 2 -->
+                <div class="card text-center" style="padding:30px">
+                    <div class="card-logo"
+                        style="background:linear-gradient(135deg,#000,#333);margin:0 auto 16px;width:70px;height:70px;font-size:1.7rem">
+                        A</div>
+                    <h3 style="font-size:1.15rem;margin-bottom:4px">Apple</h3>
+                    <p style="color:var(--gray);font-size:.85rem;margin-bottom:12px">Technology &bull; Cupertino, CA</p>
+                    <p style="font-size:.88rem;color:var(--dark-gray);margin-bottom:16px">Creating products that enrich
+                        people's lives through innovative hardware and software.</p>
+                    <div class="flex-between" style="gap:8px">
+                        <span class="badge badge-accent">98 Jobs</span>
+                        <a href="jobs.html" class="btn btn-outline btn-sm">View Jobs</a>
+                    </div>
+                </div>
+
+                <!-- Company 3 -->
+                <div class="card text-center" style="padding:30px">
+                    <div class="card-logo"
+                        style="background:linear-gradient(135deg,#0078D4,#00BCF2);margin:0 auto 16px;width:70px;height:70px;font-size:1.7rem">
+                        M</div>
+                    <h3 style="font-size:1.15rem;margin-bottom:4px">Microsoft</h3>
+                    <p style="color:var(--gray);font-size:.85rem;margin-bottom:12px">Technology &bull; Redmond, WA</p>
+                    <p style="font-size:.88rem;color:var(--dark-gray);margin-bottom:16px">Empowering every person and
+                        organization on the planet to achieve more.</p>
+                    <div class="flex-between" style="gap:8px">
+                        <span class="badge badge-accent">210 Jobs</span>
+                        <a href="jobs.html" class="btn btn-outline btn-sm">View Jobs</a>
+                    </div>
+                </div>
+
+                <!-- Company 4 -->
+                <div class="card text-center" style="padding:30px">
+                    <div class="card-logo"
+                        style="background:linear-gradient(135deg,#FF6F00,#FF8F00);margin:0 auto 16px;width:70px;height:70px;font-size:1.7rem">
+                        A</div>
+                    <h3 style="font-size:1.15rem;margin-bottom:4px">Amazon</h3>
+                    <p style="color:var(--gray);font-size:.85rem;margin-bottom:12px">E-Commerce &bull; Seattle, WA</p>
+                    <p style="font-size:.88rem;color:var(--dark-gray);margin-bottom:16px">Being Earth's most
+                        customer-centric company and best place to buy anything online.</p>
+                    <div class="flex-between" style="gap:8px">
+                        <span class="badge badge-accent">175 Jobs</span>
+                        <a href="jobs.html" class="btn btn-outline btn-sm">View Jobs</a>
+                    </div>
+                </div>
+
+                <!-- Company 5 -->
+                <div class="card text-center" style="padding:30px">
+                    <div class="card-logo"
+                        style="background:linear-gradient(135deg,#0077B5,#00A0DC);margin:0 auto 16px;width:70px;height:70px;font-size:1.7rem">
+                        in</div>
+                    <h3 style="font-size:1.15rem;margin-bottom:4px">LinkedIn</h3>
+                    <p style="color:var(--gray);font-size:.85rem;margin-bottom:12px">Technology &bull; San Francisco, CA
+                    </p>
+                    <p style="font-size:.88rem;color:var(--dark-gray);margin-bottom:16px">Connecting the world's
+                        professionals to make them more productive and successful.</p>
+                    <div class="flex-between" style="gap:8px">
+                        <span class="badge badge-accent">67 Jobs</span>
+                        <a href="jobs.html" class="btn btn-outline btn-sm">View Jobs</a>
+                    </div>
+                </div>
+
+                <!-- Company 6 -->
+                <div class="card text-center" style="padding:30px">
+                    <div class="card-logo"
+                        style="background:linear-gradient(135deg,#1DB954,#1ed760);margin:0 auto 16px;width:70px;height:70px;font-size:1.7rem">
+                        S</div>
+                    <h3 style="font-size:1.15rem;margin-bottom:4px">Spotify</h3>
+                    <p style="color:var(--gray);font-size:.85rem;margin-bottom:12px">Entertainment &bull; Stockholm,
+                        Sweden</p>
+                    <p style="font-size:.88rem;color:var(--dark-gray);margin-bottom:16px">Unlocking the potential of
+                        human creativity by giving creators tools to reach listeners.</p>
+                    <div class="flex-between" style="gap:8px">
+                        <span class="badge badge-accent">42 Jobs</span>
+                        <a href="jobs.html" class="btn btn-outline btn-sm">View Jobs</a>
+                    </div>
+                </div>
+
+                <!-- Company 7 -->
+                <div class="card text-center" style="padding:30px">
+                    <div class="card-logo"
+                        style="background:linear-gradient(135deg,#E1306C,#F56040);margin:0 auto 16px;width:70px;height:70px;font-size:1.7rem">
+                        I</div>
+                    <h3 style="font-size:1.15rem;margin-bottom:4px">Instagram</h3>
+                    <p style="color:var(--gray);font-size:.85rem;margin-bottom:12px">Social Media &bull; New York, NY
+                    </p>
+                    <p style="font-size:.88rem;color:var(--dark-gray);margin-bottom:16px">Bringing you closer to the
+                        people and things you love through visual storytelling.</p>
+                    <div class="flex-between" style="gap:8px">
+                        <span class="badge badge-accent">53 Jobs</span>
+                        <a href="jobs.html" class="btn btn-outline btn-sm">View Jobs</a>
+                    </div>
+                </div>
+
+                <!-- Company 8 -->
+                <div class="card text-center" style="padding:30px">
+                    <div class="card-logo"
+                        style="background:linear-gradient(135deg,#5B2C6F,#8E44AD);margin:0 auto 16px;width:70px;height:70px;font-size:1.7rem">
+                        T</div>
+                    <h3 style="font-size:1.15rem;margin-bottom:4px">Twitch</h3>
+                    <p style="color:var(--gray);font-size:.85rem;margin-bottom:12px">Entertainment &bull; San Francisco,
+                        CA</p>
+                    <p style="font-size:.88rem;color:var(--dark-gray);margin-bottom:16px">Building the leading
+                        live-streaming platform for gamers and creative communities.</p>
+                    <div class="flex-between" style="gap:8px">
+                        <span class="badge badge-accent">31 Jobs</span>
+                        <a href="jobs.html" class="btn btn-outline btn-sm">View Jobs</a>
+                    </div>
+                </div>
+
+                <!-- Company 9 -->
+                <div class="card text-center" style="padding:30px">
+                    <div class="card-logo"
+                        style="background:linear-gradient(135deg,#FF4500,#FF6347);margin:0 auto 16px;width:70px;height:70px;font-size:1.7rem">
+                        R</div>
+                    <h3 style="font-size:1.15rem;margin-bottom:4px">Reddit</h3>
+                    <p style="color:var(--gray);font-size:.85rem;margin-bottom:12px">Social Media &bull; San Francisco,
+                        CA</p>
+                    <p style="font-size:.88rem;color:var(--dark-gray);margin-bottom:16px">Home to thousands of
+                        communities and the best of the internet's conversations.</p>
+                    <div class="flex-between" style="gap:8px">
+                        <span class="badge badge-accent">28 Jobs</span>
+                        <a href="jobs.html" class="btn btn-outline btn-sm">View Jobs</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="nav-logo" style="margin-bottom:16px">
+                        <img src="images/logo.svg" alt="JobHub" style="filter:brightness(10)">
+                    </a>
+                    <p>JobHub connects talented professionals with innovative companies worldwide.</p>
+                </div>
+                <div>
+                    <h4>For Job Seekers</h4>
+                    <ul>
+                        <li><a href="jobs.html">Browse Jobs</a></li>
+                        <li><a href="companies.html">Companies</a></li>
+                        <li><a href="register.html">Create Account</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>For Employers</h4>
+                    <ul>
+                        <li><a href="post-job.html">Post a Job</a></li>
+                        <li><a href="register.html">Register</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Resources</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 JobHub. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
